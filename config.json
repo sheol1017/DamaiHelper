@@ -18,7 +18,7 @@
     "viewer_person": [
         1
     ],
-    "driver_path": "C:\\Users\\admin\\Desktop\\damaihelper-main\\chromedriver.exe",
+    "driver_path": "C:\\development\\projects\\01_PythonProjects\\DamaiHelper\\DamaiHelper\\chromedriver\\chromedriver.exe",
     "damai_url": "https://www.damai.cn/",
     "target_url": "https://m.damai.cn/damai/detail/item.html?itemId=门票ID",
     "comment": {

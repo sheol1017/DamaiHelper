@@ -1,4 +1,5 @@
 # 大麦抢票脚本
+https://blog.csdn.net/gitblog_00719/article/details/154401032?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522fda993b885abe3b4fbffbf301b91618c%2522%252C%2522scm%2522%253A%252220140713.130102334.pc%255Fall.%2522%257D&request_id=fda993b885abe3b4fbffbf301b91618c&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~time_text~default-1-154401032-null-null.142^v102^pc_search_result_base5&utm_term=%E5%A4%A7%E9%BA%A6%E6%8A%A2%E7%A5%A8&spm=1018.2226.3001.4187
 
 ## 初衷
 不要再让你爱的人花高价去买黄牛票。
@@ -25,6 +26,9 @@
 - Python3
     - Selenium (4.10.0以下版本)
 - Chrome 以及配置与 Chrome 版本兼容的 ChromeDriver （当然，你也可以自行研究改用其它浏览器驱动）。
+
+Chrome is up to date
+Version 142.0.7444.176 (Official Build) (64-bit)
 
 #### 脚本配置
 - 参照config.json中的[comment]字段。
